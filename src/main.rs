@@ -5,7 +5,7 @@ mod vga_buffer;
 
 use core::panic::PanicInfo;
 
-static HELLO: &[u8] = b"Hola Eliud, este es mi Sistema operativo";
+static HELLO: &[u8] = b"Hello everyone, this is YumeOs";
 
 #[unsafe(no_mangle)]
 pub extern "C" fn _start() -> ! {
